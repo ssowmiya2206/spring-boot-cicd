@@ -1,4 +1,3 @@
-Set-Content -Path "Jenkinsfile" -Value @'
 pipeline {
     agent any
 
