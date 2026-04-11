@@ -1,3 +1,4 @@
+Set-Content -Path "Jenkinsfile" -Value @'
 pipeline {
     agent any
 
@@ -23,7 +24,7 @@ pipeline {
 
         stage('Deploy to Kubernetes') {
             steps {
-                bat 'kubectl apply -f deployment.yaml --validate=false'
+                bat 'kubectl apply -f deployment.yaml --validate=false --kubeconfig="C:\\ProgramData\\Jenkins\\.jenkins\\.kube\\config"'
             }
         }
     }
